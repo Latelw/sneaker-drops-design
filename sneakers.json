@@ -1,0 +1,7 @@
+[
+  {"sneakerId" : 1, "brand" :  "Nike", "model" :  "AirMax", "price" :  109.99},
+  {"sneakerId" : 2, "brand" :  "Nike", "model" :  "Foamposite", "price" :  199.99},
+  {"sneakerId" : 3, "brand" :  "Nike", "model" :  "HyperDunk", "price" :  79.99},
+  {"sneakerId" : 4, "brand" :  "Nike", "model" :  "AirForce", "price" :  99.99},
+  {"sneakerId" : 5, "brand" :  "Jordan", "model" :  "Retro 11", "price" :  220.00}
+]
